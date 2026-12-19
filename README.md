@@ -1,5 +1,7 @@
-
 ## Ex 01 -Simple Web Server using Spring Boot
+**Name:** Varsha A
+
+**Reg No:** 212223220121
 
 ## AIM:
 To develop a Simple Web Server using Spring Boot that can handle basic HTTP requests and return appropriate responses through RESTful endpoints.
@@ -127,9 +129,10 @@ public class HelloController {
 
  server.port=8081
 
+## Output:
+<img width="1917" height="1020" alt="image" src="https://github.com/user-attachments/assets/eabbfd30-0e82-431c-b6de-1e59cb1217e7" />
+<img width="1917" height="1016" alt="image" src="https://github.com/user-attachments/assets/217a9881-29dd-4220-9c53-5ad6704ff6da" />
 
-
-
-Output:
-
+## Result:
+Thus, a simple web server was successfully developed using Spring Boot in IntelliJ IDEA. The application successfully handled a GET request through the /hello REST endpoint and returned the response "Hello, Spring Boot!".
 
